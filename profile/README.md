@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="../assets/logo.png" alt="Tariq" width="160" />
+  <img src="../tariq-logo-white-tile.png" alt="Tariq" width="160" />
 
   <h1>A better way to wait.</h1>
 
